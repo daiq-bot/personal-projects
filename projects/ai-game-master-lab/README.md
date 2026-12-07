@@ -13,6 +13,8 @@ Tabletop games have been a long-standing interest of mine. As I learned more abo
 ## Key Features
 
 - Solo campaigns with conditional AI companions
+- Chinese UI and narrative localization support
+- Rule-engine and combat spawn-placement extensions on top of OGM's core engine
 - Persistent character, inventory, and campaign state
 - Rule-based actions and narrative generation via LLM tool calling
 - Campaign memory and hybrid context retrieval across sessions

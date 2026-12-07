@@ -43,9 +43,9 @@ flowchart LR
 
 *Local prototype interface shown with synthetic sample hand review data.*
 
-## Demo
+## Live Demo
 
-- Online training alpha: [https://gto-ai-coach-alpha.streamlit.app/](https://gto-ai-coach-alpha.streamlit.app/)
+- **GTO AI Coach Alpha (Public Live Demo):** [https://gto-ai-coach-alpha.streamlit.app/](https://gto-ai-coach-alpha.streamlit.app/) *(Hosted on Streamlit Community Cloud free tier; if inactive, the first visit may display a wake-up button and take ~20–30 seconds to resume.)*
 
 ## Development Status
 
