@@ -8,7 +8,8 @@ For my academic background, research projects, publications, and CV, please visi
 
 | Project | Domain | Status | Summary |
 | --- | --- | --- | --- |
-| [GTO PokerTrainer](projects/gto-pokertrainer/README.md) | Software / Game Theory | Online alpha; local solver in development | Practice and hand-review tool combining a 100bb heads-up preflop policy with native Rust postflop solver integration and EV-loss analysis. |
+| [Construction Engineering Interactive Teaching Tools](projects/equipment-productivity-explorer/README.md) | Engineering / Education | Live public web apps | Zero-dependency browser tools for heavy civil equipment fleet balance (CEM 441) and Critical Path Method scheduling (CE 420/520). |
+| [GTO PokerTrainer](projects/gto-pokertrainer/README.md) | Software / Game Theory | Online alpha (Streamlit); local solver in development | Practice and hand-review tool combining a 100bb heads-up preflop policy with native Rust postflop solver integration and EV-loss analysis. |
 | [Deep Value Research Lab](projects/deep-value-research-lab/README.md) | Software / Multi-Agent AI | Research prototype | Value investing research workbench combining deterministic financial calculations, source-linked disclosures, and a three-layer AI review workflow. |
 | [AI Game Master Lab](projects/ai-game-master-lab/README.md) | AI / Interactive Storytelling | Prototype (OGM extension) | Personal extension of the open-source Open Game Master (OGM) platform for solo campaigns with AI companions, persistent SQLite state, and hybrid memory retrieval. |
 | [Self-hosted Lab](projects/self-hosted-lab/README.md) | Infrastructure / DevOps | Active personal infrastructure | Lightweight Ubuntu cloud environment with minimal/full Docker Compose profiles, private networking, monitoring, and encrypted off-host backups. |
