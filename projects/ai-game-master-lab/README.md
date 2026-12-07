@@ -4,7 +4,7 @@
 
 AI Game Master Lab is a personal experiment customizing the open-source Open Game Master (OGM) platform for solo tabletop role-playing adventures, focusing on flexible storytelling, rule-based play, and continuity across sessions.
 
-*Attribution: Built as a personal extension on top of the open-source Open Game Master (OGM) engine; original upstream engine authorship belongs to Open Game Master.*
+*Attribution: Built as a personal extension on top of the open-source [Open Game Master (OGM)](https://github.com/Lebbitheplow/open-game-master) platform (MIT License, Copyright © 2026 Jacob Ferrari and Kaleb Lutterman). Original upstream engine authorship belongs to the Open Game Master authors.*
 
 ## Motivation
 
