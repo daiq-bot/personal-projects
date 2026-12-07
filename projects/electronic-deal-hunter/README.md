@@ -4,6 +4,12 @@
 
 ElectronicDealHunter is a zero-dependency Python system for monitoring U.S. electronics and hardware listings across marketplaces, surplus auctions, RSS feeds, and email alerts. It normalizes multi-channel inputs, filters defective or carrier-locked listings, and estimates total landed cost against a four-tier market valuation baseline.
 
+## Links
+
+- **Source Code:** https://github.com/daiq-bot/electronic-deal-hunter
+- **Documentation:** https://github.com/daiq-bot/electronic-deal-hunter#readme
+- **Latest Release:** https://github.com/daiq-bot/electronic-deal-hunter/releases/latest
+
 ## Key Features
 
 - **Multi-source ingestion:** Unified webhook endpoint (`POST /api/ingest`) with Bearer token and `HMAC-SHA256` replay protection, read-only IMAP-SSL saved-search email collection, RSS/surplus feed polling, and HTTP `ETag`/`If-Modified-Since` page-change monitoring.

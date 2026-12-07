@@ -4,10 +4,13 @@
 
 Two browser-based interactive engineering education tools built for construction engineering and management coursework at Oregon State University. Both tools run client-side with zero external runtime dependencies and pair quantitative engineering logic with accessible visual feedback.
 
-## Live Demos
+## Links
 
-- **Equipment Productivity Explorer (CEM 441):** [https://qichangdai.pages.dev/teaching/portfolio/#explorer](https://qichangdai.pages.dev/teaching/portfolio/#explorer)
-- **Interactive CPM Schedule Explorer (CE 420/520):** [https://qichangdai.pages.dev/teaching/engineering-planning/#explorer](https://qichangdai.pages.dev/teaching/engineering-planning/#explorer)
+- **Source Code:** https://github.com/daiq-bot/construction-engineering-tools
+- **Documentation:** https://github.com/daiq-bot/construction-engineering-tools#readme
+- **Live Demo (Standalone):** https://daiq-bot.github.io/construction-engineering-tools/
+- **Live Demos (Academic Portfolios):** [CEM 441 Equipment Productivity](https://qichangdai.pages.dev/teaching/portfolio/#explorer) | [CE 420/520 CPM Schedule](https://qichangdai.pages.dev/teaching/engineering-planning/#explorer)
+- **Latest Release:** https://github.com/daiq-bot/construction-engineering-tools/releases/latest
 
 ## Key Features
 
