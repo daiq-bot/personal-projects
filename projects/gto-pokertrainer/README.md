@@ -31,8 +31,12 @@ flowchart LR
 ## My Contributions
 
 - Developed the web training interface (`GTO AI Coach Alpha`), hand-state reconstruction logic, EV-loss calculation pipeline, asynchronous job runner, and solver quality gates.
-- Integrated third-party preflop policy tables and an external native Rust postflop solver engine rather than implementing the underlying CFR solving algorithm from scratch.
+- Integrated third-party preflop policy tables and the open-source Rust postflop solver [`postflop`](https://github.com/ucsandman/postflop).
 
 ## Development Status
 
 Public Alpha (web trainer) / In Development (local postflop solver workbench).
+
+## Acknowledgments
+
+Postflop solver integration uses [postflop](https://github.com/ucsandman/postflop) (MIT License, Copyright © 2026 Wes Sander).

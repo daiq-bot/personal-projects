@@ -23,6 +23,10 @@ flowchart LR
 
 - Designed and implemented the entire Python 3.11+ standard-library backend, SQLite schema, 600+ compiled hardware matching rules, valuation engine, SVG charting UI, and optional browser/mobile capture clients.
 
+## Screenshots
+
+![ElectronicDealHunter synthetic demo report](images/dealhunter-demo.png)
+
 ## Development Status
 
-Local Application (deployed in a private container with `mem_limit: 160m`).
+Self-hosted Application (runs in a Python 3.12 container with `mem_limit: 160m`; 168 unit tests passing).
