@@ -1,52 +1,38 @@
 # GTO PokerTrainer
 
-## Project Overview
+## Overview
 
-GTO PokerTrainer is a personal software project designed to provide a more approachable way to learn poker strategy through hands-on practice and structured hand review. The local solver prototype reconstructs betting sequences from completed hands and compares actions using expected value (EV).
-
-## Motivation
-
-I started playing poker with friends and gradually became interested in the strategy behind the game. As I explored existing poker training software, I found that the many features of commercial tools made it difficult to know where to begin. I wanted a simpler way to practice, review decisions, and build an understanding of strategy.
-
-## Key Features
-
-- Street-by-street hand review
-- Preflop strategy feedback
-- Postflop action EV and conditional EV loss
-- Asynchronous hand analysis with runtime limits and solver quality checks
-
-## Technical Architecture
-
-The local prototype reconstructs betting sequences, combines a preflop strategy with a native postflop solver, and checks solution quality before displaying feedback.
-
-```mermaid
-flowchart LR
-    A["01 Completed hand<br/>Exact action replay"] --> B["02 Range + tree<br/>Preflop policy / native solver"]
-    B --> C["03 Quality gate<br/>Comparable action EVs"]
-    C --> D["04 Review UI<br/>EV loss + evidence tier"]
-```
-
-### Technical Approach
-
-- **State reconstruction:** Replay the betting sequence with exact action sizes and compatible hand ranges.
-- **Hybrid strategy reference:** Combine a 100bb heads-up preflop policy with a native Rust postflop solver.
-- **Decision feedback:** Calculate EV loss from comparable action values at the same decision node.
-- **Runtime management:** Use asynchronous jobs, time limits, and solver quality checks.
-
-### Technology Stack
-
-`Python` · `FastAPI` · `Rust solver integration` · `React / TypeScript` · `Game theory`
-
-## Screenshots
-
-![Local PokerTrainer interface with sample hand data](images/poker-review-fixture.png)
-
-*Local prototype interface shown with synthetic sample hand review data.*
+GTO PokerTrainer is a strategy training and hand-review application for No-Limit Hold'em. It combines preflop strategy references with postflop solver integration to replay completed hands and measure decision quality using expected value (EV) loss.
 
 ## Live Demo
 
-- **GTO AI Coach Alpha (Public Live Demo):** [https://gto-ai-coach-alpha.streamlit.app/](https://gto-ai-coach-alpha.streamlit.app/) *(Hosted on Streamlit Community Cloud free tier; if inactive, the first visit may display a wake-up button and take ~20–30 seconds to resume.)*
+- **GTO AI Coach Alpha:** [https://gto-ai-coach-alpha.streamlit.app/](https://gto-ai-coach-alpha.streamlit.app/) *(May require a wake-up after inactivity.)*
+
+## Key Features
+
+- Bilingual (English / Simplified Chinese) decision training, strategy training, and range study workflows.
+- Street-by-street hand replay reconstructing exact betting sequences and compatible hand ranges.
+- Postflop action EV comparison and conditional EV-loss feedback at decision nodes.
+- Asynchronous solver job management with runtime limits and solution quality checks.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    A["Completed Hand<br/>Exact action replay"] --> B["Strategy & Solver Layer<br/>Preflop policy + Rust postflop solver"]
+    B --> C["Quality Gate<br/>Comparable action EVs"]
+    C --> D["Review UI<br/>EV loss + evidence tier"]
+```
+
+## Screenshots
+
+![Local GTO PokerTrainer hand-review interface with synthetic sample data](images/poker-review-fixture.png)
+
+## My Contributions
+
+- Developed the web training interface (`GTO AI Coach Alpha`), hand-state reconstruction logic, EV-loss calculation pipeline, asynchronous job runner, and solver quality gates.
+- Integrated third-party preflop policy tables and an external native Rust postflop solver engine rather than implementing the underlying CFR solving algorithm from scratch.
 
 ## Development Status
 
-Online training alpha is available; local postflop solver integration is under active development. Source code is currently maintained privately.
+Public Alpha (web trainer) / In Development (local postflop solver workbench).
